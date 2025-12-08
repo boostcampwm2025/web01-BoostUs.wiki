@@ -8,7 +8,7 @@ Welcome to the web01-boostcamp wiki!
 
 - 개발 도구와 환경을 결정하고, 모든 팀원의 개발 환경을 동일하게 세팅합니다.
 - 팀 단위로 작업시 브랜치 전략을 고민하여 GitHub 사용 규칙을 세웁니다.
-- `GitHub 프로젝트 저장소`를 개설합니다.
+- `GitHub 프로젝트 저장소`를 개설합니다. (x)
     - 팀 별 저장소를 부스트캠프 웹모바일 10기 GitHub에 public 저장소로 생성하세요.
         - 저장소 네이밍 컨벤션: 팀ID-팀명(영문) (ex. web01-boostcamp)
     - 모든 팀원을 collaborator로 추가합니다
