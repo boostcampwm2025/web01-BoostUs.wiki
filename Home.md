@@ -1,15 +1,35 @@
-Welcome to the web01-boostcamp wiki!
+## 팀원 소개
+<table>
+  <!-- 사진 + 영어이름 -->
+  <tr>
+    <td align="center">
+      <img src="https://avatars.githubusercontent.com/u/176555595?v=4" width="120"><br>
+      <b>Rooney</b>
+    </td>
+    <td align="center">
+      <img src="https://avatars.githubusercontent.com/u/141974597?v=4" width="120"><br>
+      <b>Jack</b>
+    </td>
+    <td align="center">
+      <img src="https://avatars.githubusercontent.com/u/29221823?v=4" width="120"><br>
+      <b>Willy</b>
+    </td>
+    <td align="center">
+      <img src="https://avatars.githubusercontent.com/u/80333011?v=4" width="120"><br>
+      <b>June</b>
+    </td>
+    <td align="center">
+      <img src="https://avatars.githubusercontent.com/u/143408530?v=4" width="120"><br>
+      <b>Tom</b>
+    </td>
+  </tr>
 
-- 팀 성장 목표: 그룹프로젝트에서 다 같이 해냈으면 하는 목표
-- 프로젝트 목표: 서비스 개발 시 가장 중요하게 생각했으면 하는 가치
-- 그라운드룰: 우리 팀이 꼭 지켜야 하는 최소한의 수칙
-- 주간 일정 및 활동 수립: 아래 [[3. 주간 일정]]
-- 이 외 좋은 협업을 위해 필요한 논의를 자유롭게 진행합니다.
-
-- 개발 도구와 환경을 결정하고, 모든 팀원의 개발 환경을 동일하게 세팅합니다.
-- 팀 단위로 작업시 브랜치 전략을 고민하여 GitHub 사용 규칙을 세웁니다.
-- `GitHub 프로젝트 저장소`를 개설합니다. (x)
-    - 팀 별 저장소를 부스트캠프 웹모바일 10기 GitHub에 public 저장소로 생성하세요.
-        - 저장소 네이밍 컨벤션: 팀ID-팀명(영문) (ex. web01-boostcamp)
-    - 모든 팀원을 collaborator로 추가합니다
-
+  <!-- 캠퍼 ID (sub 전용 행) -->
+  <tr>
+    <td align="center"><a href="https://github.com/leeHB-1007">J220_이현빈</a></td>
+    <td align="center"><a href="https://github.com/LimSR12">J229_임승렬</a></td>
+    <td align="center"><a href="https://github.com/JangDongHo">J235_장동호</a></td>
+    <td align="center"><a href="https://github.com/whateveriiwant">J242_정승준</a></td>
+    <td align="center"><a href="https://github.com/DevJunz">J273_최준환</a></td>
+  </tr>
+</table>
