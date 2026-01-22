@@ -19,6 +19,10 @@
 - [개발일지](개발일지)
 
 ---
+## 서버 아키텍처
+- [서버 아키텍처](서버 아키텍처)
+
+---
 
 ## 🎤 데모 자료
 - [2주차 데모 자료](https://www.figma.com/slides/1a63kepgQNEMaC0Vb46XjG/2%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EB%AA%A8-%EC%9E%90%EB%A3%8C?node-id=1-294&t=OYFFEOACJA6HZ7cV-0)
