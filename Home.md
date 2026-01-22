@@ -34,6 +34,6 @@
   </tr>
 </table>
 
-<img width="713" height="543" alt="image" src="https://github.com/user-attachments/assets/ce7d9809-1c96-4057-be8e-0b6f1dd8226e" />
+## 시간표
+<img width="810" height="500" alt="boostus-시간표" src="https://github.com/user-attachments/assets/8748590d-32b1-4084-96b5-1dd292018981" />
 
-- 보라색 = 자율 개발 시간
