@@ -33,3 +33,7 @@
     <td align="center"><a href="https://github.com/DevJunz">J273_최준환</a></td>
   </tr>
 </table>
+
+<img width="713" height="543" alt="image" src="https://github.com/user-attachments/assets/ce7d9809-1c96-4057-be8e-0b6f1dd8226e" />
+
+- 보라색 = 자율 개발 시간
