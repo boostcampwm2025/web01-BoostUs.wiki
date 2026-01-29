@@ -51,6 +51,8 @@
   </tr>
 </table>
 
+<br>
+
 ## 🔹 시간표
 <img width="810" height="500" alt="boostus-시간표" src="https://github.com/user-attachments/assets/8748590d-32b1-4084-96b5-1dd292018981" />
 
