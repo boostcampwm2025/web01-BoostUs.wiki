@@ -1,28 +1,51 @@
-#### ⭐ Home
+<details open>
+<summary><strong>⭐ Home</strong></summary>
+
 - [Home](Home)
 
-#### 🤝 팀 소개
+</details>
+
+<details open>
+<summary><strong>🤝 팀 소개</strong></summary>
+
 - [팀 소개](팀-소개)
 - [Ground Rule](그라운드-룰)
 
+</details>
 
-#### 🧩 서비스 개요
+<details open>
+<summary><strong>🧩 서비스 개요</strong></summary>
+
 - [서비스 목적](서비스-개요#서비스-목적)
 - [서비스 기능](서비스-개요#서비스-기능)
 - [서비스 아키텍처](서비스-아키텍처)
 
+</details>
 
-#### 🏗️ 설계 자료
+<details open>
+<summary><strong>🏗️ 설계 자료</strong></summary>
+
 - [DB 설계](DB-설계)
 
+</details>
 
-#### 📆 회의록
+<details open>
+<summary><strong>📆 회의록</strong></summary>
+
 - [회의록](회의록)
 
+</details>
 
-#### 📓 개발일지
+<details open>
+<summary><strong>📓 개발일지</strong></summary>
+
 - [개발일지](개발일지)
 
+</details>
 
-#### 🎬 데모 자료
+<details open>
+<summary><strong>🎬 데모 자료</strong></summary>
+
 - [데모 자료 모음](데모-자료-모음)
+
+</details>
