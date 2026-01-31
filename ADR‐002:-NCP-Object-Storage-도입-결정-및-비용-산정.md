@@ -1,6 +1,8 @@
 ## 1. Status (상태)
 
-- ✅ Accepted
+- 상태: ✅ Accepted
+- 작성자: [LimSR12](https://github.com/LimSR12)
+
 
 ## 2. Context (배경)
 
@@ -119,4 +121,4 @@ Object Storage 이용 신청 과정에서 팀 계정(서브 계정) 권한 문�
 
 ## 6. 작성 일자
 
-- 2026-01-23
+- 2026-01-31
