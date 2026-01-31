@@ -1,7 +1,7 @@
 ## 1. Status (상태)
 
 - 상태 : ✅ Accepted
-- 작성자: @LimSR12
+- 작성자: [LimSR12](https://github.com/LimSR12)
 
 ## 2. Context (배경)
 
