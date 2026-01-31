@@ -1,6 +1,7 @@
 ## 1. Status (상태)
 
-- ✅ Accepted
+- 상태: ✅ Accepted
+- 작성자: [LimSR12](https://github.com/LimSR12)
 
 ## 2. Context (배경)
 
@@ -161,4 +162,4 @@ CD는 서버에서 이미지를 실행하는 책임만 가진다.
 
 ## 6. 작성 일자
 
-- 2026-01-14
+- 2026-01-31
