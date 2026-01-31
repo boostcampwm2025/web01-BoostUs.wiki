@@ -1,12 +1,12 @@
 <details open>
-<summary><strong>⭐ Home</strong></summary>
+<summary><strong>🏠 Home</strong></summary>
 
 - [Home](Home)
 
 </details>
 
 <details open>
-<summary><strong>🤝 팀 소개</strong></summary>
+<summary><strong>🌟 팀 소개</strong></summary>
 
 - [팀 소개](팀-소개)
 - [Ground Rule](그라운드-룰)
@@ -15,7 +15,7 @@
 </details>
 
 <details open>
-<summary><strong>🧩 서비스 개요</strong></summary>
+<summary><strong>🌟 서비스 소개</strong></summary>
 
 - [서비스 소개](서비스-소개)
 - [서비스 아키텍처](서비스-아키텍처)
@@ -23,9 +23,10 @@
 </details>
 
 <details open>
-<summary><strong>🏗️ 설계 자료</strong></summary>
+<summary><strong>📄 문서 </strong></summary>
 
 - [DB 설계](DB-설계)
+- [Redis 스키마 명세](Redis-스키마-명세서)
 
 </details>
 
