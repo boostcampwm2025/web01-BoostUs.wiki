@@ -1,16 +1,39 @@
-## 🔹 BoostUs는 무슨 서비스인가요?
+## 🔹 프로젝트 소개
 
-- **BoostUs**는 부스트캠프에서 만들어진 수많은 프로젝트, 회고, 학습 경험들을 **하나로 모아 연결하는 커뮤니티·아카이빙 플랫폼**입니다.
+> 경험이 남고, 성장이 이어지는 곳.
 
-- 지금까지 부스트캠프의 **값진 경험**들은 개인 블로그, GitHub, Slack 등 여러 플랫폼에 흩어져 기록되어 왔습니다.
+**boostus**는 부스트캠프에서의 경험이 흩어지지 않고, 이어지도록 만드는 공간입니다.
 
-- BoostUs는 이렇게 분산된 기록들을 하나의 공간으로 모아, **경험을 자산으로 정리하고 성장이 또 다른 성장으로 이어지도록** 돕습니다.
+부스트캠프에서 만들어진 프로젝트와 학습 기록을 모아 한 사람의 성장이 다음 사람의 시작이 되도록 돕습니다.
 
+<br>
+
+## 🔹 서비스 기획 배경
+
+## 🔹 서비스 주요 기능
+
+## 🔹 서비스 아키텍처
+
+<img width="640" height="715" alt="스크린샷 2026-01-30 오전 10 28 45" src="https://github.com/user-attachments/assets/3b8165b7-6462-4ec2-8879-53fb855e8c4e" />
+
+## 🔹 기술 스택
+
+| Category           | Stack                                                                                                                                                                                                                                                     |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Language**       | ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge\&logo=typescript\&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge\&logo=javascript\&logoColor=%23F7DF1E) |
+| **Frontend**       | ![Next.js](https://img.shields.io/badge/Next-black?style=for-the-badge\&logo=next.js\&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge\&logo=tailwind-css\&logoColor=white)                    |
+| **Backend**        | ![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge\&logo=node.js\&logoColor=white) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge\&logo=nestjs\&logoColor=white)                                 |
+| **Database & ORM** | ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge\&logo=mysql\&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge\&logo=Prisma\&logoColor=white)                                          |
+| **Infra & DevOps** | ![NCP](https://img.shields.io/badge/Naver%20Cloud-03C75A?style=for-the-badge&logo=naver&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge\&logo=docker\&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge\&logo=nginx\&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)  |
+
+<br>
 
 ## 🔹 바로가기
 - [팀 노션](https://www.notion.so/Pole-Position-2c3d4705e03f80f7bba0c5264dc7be36)
 - [개발일지](https://pole-position.notion.site/2c3d4705e03f801aac4be93011aa697d?v=2c3d4705e03f80bcb716000c05c82a86)
 - [문서 아카이빙](https://pole-position.notion.site/2c6d4705e03f80738eaac81a8c4ac9ee)
+
+<br>
 
 ## 🔹 ADR 바로가기
   - [ADR-001: ORM 결정](https://github.com/boostcampwm2025/web01-BoostUs/wiki/ADR%E2%80%90001:-ORM-%EA%B2%B0%EC%A0%95)
@@ -24,13 +47,12 @@
 <br>
 
 ## 🔹 팀 소개
-팀명 : **폴포지션** 🏁
+저희는 팀 **폴포지션** 🏁 입니다!
 
-**폴포지션**은 레이싱에서 출발선 맨 앞자리를 의미해요.
+폴포지션은 F1 레이싱에서 출발선의 맨 앞자리를 의미합니다.<br>
+저희는 언제나 가장 앞에서 고민하고, 먼저 시도하며,
+새로운 출발을 만들어가는 팀이 되고자 이 이름을 선택했습니다.
 
-<br>
-
-## 🔹 팀원 소개
 <table>
   <!-- 사진 + 영어이름 -->
   <tr>
