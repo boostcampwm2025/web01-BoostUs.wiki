@@ -7,7 +7,7 @@
 - BoostUs는 이렇게 분산된 기록들을 하나의 공간으로 모아, **경험을 자산으로 정리하고 성장이 또 다른 성장으로 이어지도록** 돕습니다.
 
 
-## 🔹 문서 바로가기
+## 🔹 바로가기
 - [팀 노션](https://www.notion.so/Pole-Position-2c3d4705e03f80f7bba0c5264dc7be36)
 - [개발일지](https://pole-position.notion.site/2c3d4705e03f801aac4be93011aa697d?v=2c3d4705e03f80bcb716000c05c82a86)
 - [문서 아카이빙](https://pole-position.notion.site/2c6d4705e03f80738eaac81a8c4ac9ee)
