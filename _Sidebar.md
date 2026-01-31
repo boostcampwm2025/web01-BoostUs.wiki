@@ -31,6 +31,13 @@
 </details>
 
 <details open>
+<summary><strong>📝 ADR </strong></summary>
+
+- [ADR-001: 이미지 업로드 아키텍처](ADR‐001:-이미지-업로드-처리-아키텍처-결정)
+
+</details>
+
+<details open>
 <summary><strong>📆 회의록</strong></summary>
 
 - [회의록](회의록)
