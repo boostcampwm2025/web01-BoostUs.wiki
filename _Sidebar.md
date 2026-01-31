@@ -33,6 +33,7 @@
 - [ADR‐004: Docker 기반 CI CD 아키텍처](https://github.com/boostcampwm2025/web01-BoostUs/wiki/ADR%E2%80%90004:-Docker-%EA%B8%B0%EB%B0%98-CI-CD-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EC%84%A4%EA%B3%84-%EA%B2%B0%EC%A0%95)
   - [ADR‐004‐1: CI/CD 파이프라인 및 트리거 정책 개선](https://github.com/boostcampwm2025/web01-BoostUs/wiki/ADR%E2%80%90004%E2%80%901:-CI-CD-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8-%EB%B6%84%EB%A6%AC-%EB%B0%8F-%ED%8A%B8%EB%A6%AC%EA%B1%B0-%EC%A0%95%EC%B1%85-%EA%B0%9C%EC%84%A0)
   - [ADR‐004‐2: CD 안정성 개선 및 서비스 단위 배포 전략](https://github.com/boostcampwm2025/web01-BoostUs/wiki/ADR%E2%80%90004%E2%80%902:-CD-%EC%95%88%EC%A0%95%EC%84%B1-%EA%B0%9C%EC%84%A0-%EB%B0%8F-%EC%84%9C%EB%B9%84%EC%8A%A4-%EB%8B%A8%EC%9C%84-%EB%B0%B0%ED%8F%AC-%EC%A0%84%EB%9E%B5-%EB%8F%84%EC%9E%85)
+- [ADR‐005: Redis 기반 프로젝트 조회수 중복 제어 도입](https://github.com/boostcampwm2025/web01-BoostUs/wiki/ADR%E2%80%90005:-Redis-%EA%B8%B0%EB%B0%98-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A1%B0%ED%9A%8C%EC%88%98-%EC%A4%91%EB%B3%B5-%EC%A0%9C%EC%96%B4-%EB%8F%84%EC%9E%85)
 
 </details>
 
