@@ -1,13 +1,7 @@
 <details open>
-<summary><strong>🏠 Home</strong></summary>
+<summary><strong>🌟 Overview</strong></summary>
 
 - [Home](Home)
-
-</details>
-
-<details open>
-<summary><strong>🌟 팀 소개</strong></summary>
-
 - [팀 소개](팀-소개)
 - [Ground Rule](그라운드-룰)
 - [기획 스프린트](기획-스프린트)
