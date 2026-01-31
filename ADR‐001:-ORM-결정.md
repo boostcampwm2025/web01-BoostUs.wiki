@@ -1,6 +1,8 @@
 ## 1. Status (상태)
 
-- ✅ Accepted
+- 상태: ✅ Accepted
+- 작성자: [LimSR12](https://github.com/LimSR12)
+
 
 ## 2. Context (배경)
 - BoostUs 백엔드는 `NestJS` + `TypeScript` 기반으로 개발되며, 프로젝트/게시글/사용자/참여자 등 관계형 데이터 모델이 많은 서비스이다.
@@ -101,4 +103,4 @@ Prisma를 선택한 이유는 다음과 같다.
 - 런타임 입력 검증 도구로 `class-validator`를 쓸지, `zod`를 쓸지 고민해봐야 할 것 같다.
 
 ## 6. 작성일자
-- 2025-12-15 
+- 2025-01-31
