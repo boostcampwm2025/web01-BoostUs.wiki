@@ -1,4 +1,4 @@
-## 🔹 프로젝트 소개
+## 🟩 프로젝트 소개
 
 > 경험이 남고, 성장이 이어지는 곳.
 
@@ -8,15 +8,15 @@
 
 <br>
 
-## 🔹 서비스 기획 배경
+## 🟩 서비스 기획 배경
 
-## 🔹 서비스 주요 기능
+## 🟩 서비스 주요 기능
 
-## 🔹 서비스 아키텍처
+## 🟩 서비스 아키텍처
 
 <img width="640" height="715" alt="스크린샷 2026-01-30 오전 10 28 45" src="https://github.com/user-attachments/assets/3b8165b7-6462-4ec2-8879-53fb855e8c4e" />
 
-## 🔹 기술 스택
+## 🟩 기술 스택
 
 | Category           | Stack                                                                                                                                                                                                                                                     |
 | ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -28,14 +28,14 @@
 
 <br>
 
-## 🔹 바로가기
+## 🟩 바로가기
 - [팀 노션](https://www.notion.so/Pole-Position-2c3d4705e03f80f7bba0c5264dc7be36)
 - [개발일지](https://pole-position.notion.site/2c3d4705e03f801aac4be93011aa697d?v=2c3d4705e03f80bcb716000c05c82a86)
 - [문서 아카이빙](https://pole-position.notion.site/2c6d4705e03f80738eaac81a8c4ac9ee)
 
 <br>
 
-## 🔹 ADR 바로가기
+## 🟩 ADR 바로가기
   - [ADR-001: ORM 결정](https://github.com/boostcampwm2025/web01-BoostUs/wiki/ADR%E2%80%90001:-ORM-%EA%B2%B0%EC%A0%95)
   - [ADR‐002: NCP Object Storage 도입 결정](https://github.com/boostcampwm2025/web01-BoostUs/wiki/ADR%E2%80%90002:-NCP-Object-Storage-%EB%8F%84%EC%9E%85-%EA%B2%B0%EC%A0%95-%EB%B0%8F-%EB%B9%84%EC%9A%A9-%EC%82%B0%EC%A0%95)
   - [ADR‐003: 이미지 업로드 아키텍처 결정](https://github.com/boostcampwm2025/web01-BoostUs/wiki/ADR%E2%80%90003:-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%97%85%EB%A1%9C%EB%93%9C-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EA%B2%B0%EC%A0%95)
@@ -46,7 +46,7 @@
 
 <br>
 
-## 🔹 팀 소개
+## 🟩 팀 소개
 저희는 팀 **폴포지션** 🏁 입니다!
 
 폴포지션은 F1 레이싱에서 출발선의 맨 앞자리를 의미합니다.<br>
