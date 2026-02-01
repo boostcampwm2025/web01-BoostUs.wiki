@@ -1,3 +1,4 @@
+<img width="100%" alt="boostus big logo" src="https://github.com/user-attachments/assets/d2616bf9-09d8-4996-a358-639584b0d64d" />
 ## 🟩 프로젝트 소개
 
 > 경험이 남고, 성장이 이어지는 곳.
