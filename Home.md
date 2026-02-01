@@ -21,6 +21,8 @@
 - **부스트캠프 외부의 비공식 오픈 채팅방은 완전한 커뮤니티로서의 기능이 부족했습니다.**
     - 캠퍼·수료생·예비 지원자 등 다양한 사람들이 소통하고 정보를 주고 받을 수 있는 커뮤니티가 필요하다고 느꼈습니다. 
 
+<br>
+
 ## 🟩 서비스 주요 기능
 
 ### ☘️ 프로젝트 모아보기
@@ -51,10 +53,13 @@
 
 <img width="100%" alt="boostus-qna" src="https://github.com/user-attachments/assets/af24f854-ccfe-4f4b-a9d8-52a02f2a9b4a" />
 
+<br>
 
 ## 🟩 서비스 아키텍처
 
 <img width="640" height="715" alt="스크린샷 2026-01-30 오전 10 28 45" src="https://github.com/user-attachments/assets/3b8165b7-6462-4ec2-8879-53fb855e8c4e" />
+
+<br>
 
 ## 🟩 기술 스택
 
