@@ -9,7 +9,7 @@
 <br>
 
 ## 🟩 서비스 기획 배경
-> [서비스 개요](https://github.com/boostcampwm2025/web01-BoostUs/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%86%8C%EA%B0%9C) 페이지로 가면 더 자세하게 확인할 수 있습니다!
+> [서비스 개요](https://github.com/boostcampwm2025/web01-BoostUs/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%86%8C%EA%B0%9C) 에서 더 자세하게 확인할 수 있습니다!
 
 - **부스트캠프의 활동이 외부에 많이 알려지지 않고 있다고 느꼈습니다.**
     - 부스트캠프는 타 부트캠프/교육기관과 다르게 외부적으로 공개된 활동이 존재하지 않습니다.
