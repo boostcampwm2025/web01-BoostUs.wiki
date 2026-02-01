@@ -23,6 +23,35 @@
 
 ## 🟩 서비스 주요 기능
 
+### ☘️ 프로젝트 모아보기
+> **한 곳에 모아 프로젝트를 더 가치 있게**
+
+- 부스트캠프의 모든 프로젝트를 한 눈에 모아 볼 수 있는 공간입니다.
+- 예비 지원자들에게는 `부스트캠프에서는 이러한 프로젝트와 경험들을 하는구나!` 라고 한눈에 확인할 수 있는 공간이 되고,
+- 캠퍼들에게는 서로의 경험을 연결하는 공간이 됩니다.
+
+<img width="100%" alt="boostus-project" src="https://github.com/user-attachments/assets/1b67ba76-c4b3-4319-8131-95cdefa13f0a" />
+   
+### ☘️ 캠퍼들의 이야기
+
+> **이야기를 연결하다**
+
+- 캠퍼들의 성장 경험과 다양한 이야기를 한 눈에 모아볼 수 있는 공간입니다.
+  - RSS 를 통해 캠퍼들이 작성한 다양한 블로그의 이야기를 아카이빙합니다.
+- 예비 지원자에게는 부스트캠프의 길잡이가 되고, 수료생의 글은 성장의 발자국이 됩니다.
+
+<img width="100%" alt="boostus-story" src="https://github.com/user-attachments/assets/61b99bca-cbbf-431e-9aaa-afd578f2e3e7" />
+
+### ☘️ 질문 & 답변
+
+> **집단지성의 힘으로 더 빠르게 성장하기**
+> 
+- 혼자 답을 찾기보다 함께 사고 과정을 나누고, 질문과 토론을 통해 문제 해결력을 키웁니다.
+- 예비 지원자에게는 부스트캠프의 학습 문화를 미리 경험하는 창이 되고, 캠퍼들에게는 서로의 성장을 가속하는 배움터가 됩니다.
+
+<img width="100%" alt="boostus-qna" src="https://github.com/user-attachments/assets/af24f854-ccfe-4f4b-a9d8-52a02f2a9b4a" />
+
+
 ## 🟩 서비스 아키텍처
 
 <img width="640" height="715" alt="스크린샷 2026-01-30 오전 10 28 45" src="https://github.com/user-attachments/assets/3b8165b7-6462-4ec2-8879-53fb855e8c4e" />
