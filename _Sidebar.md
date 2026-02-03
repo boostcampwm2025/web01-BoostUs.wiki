@@ -39,18 +39,20 @@
 </details>
 
 <details open>
+<summary><strong>📓 개발 블로그 </strong></summary>
+
+- [개발일지 바로가기 링크](개발일지)
+
+</details>
+
+
+<details open>
 <summary><strong>📆 회의록</strong></summary>
 
 - [회의록](회의록)
 
 </details>
 
-<details open>
-<summary><strong>📓 개발일지</strong></summary>
-
-- [개발일지](개발일지)
-
-</details>
 
 <details open>
 <summary><strong>🎬 데모 자료</strong></summary>
