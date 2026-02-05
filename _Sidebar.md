@@ -36,6 +36,7 @@
 - [ADR‐005: Redis 기반 조회수 중복 제어](https://github.com/boostcampwm2025/web01-BoostUs/wiki/ADR%E2%80%90005:-Redis-%EA%B8%B0%EB%B0%98-%EC%A1%B0%ED%9A%8C%EC%88%98-%EC%A4%91%EB%B3%B5-%EC%A0%9C%EC%96%B4-%EB%8F%84%EC%9E%85)
 - [ADR‐006: 게시글 목록 API 페이지네이션 방식 결정](https://github.com/boostcampwm2025/web01-BoostUs/wiki/ADR%E2%80%90006:-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EB%AA%A9%EB%A1%9D-API-%ED%8E%98%EC%9D%B4%EC%A7%80%EB%84%A4%EC%9D%B4%EC%85%98-%EB%B0%A9%EC%8B%9D-%EA%B2%B0%EC%A0%95)
 - [ADR-007: FE 디자인 패턴 구성(FSD)](https://github.com/boostcampwm2025/web01-BoostUs/wiki/ADR%E2%80%90007-FE-%EB%94%94%EC%9E%90%EC%9D%B8-%ED%8C%A8%ED%84%B4-%EA%B5%AC%EC%84%B1(FSD))
+- [ADR-008: 렌더링 전략 최적화 (ISR & On-demand ISR + Hydration)](https://github.com/boostcampwm2025/web01-BoostUs/wiki/ADR-008:-%EB%A0%8C%EB%8D%94%EB%A7%81-%EC%A0%84%EB%9E%B5-%EC%B5%9C%EC%A0%81%ED%99%94-(ISR-&-On%E2%80%90demand-ISR---Hydration))
 
 </details>
 
