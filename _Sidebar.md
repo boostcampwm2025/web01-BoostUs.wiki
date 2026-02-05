@@ -37,6 +37,7 @@
 - [ADR‐006: 게시글 목록 API 페이지네이션 방식 결정](https://github.com/boostcampwm2025/web01-BoostUs/wiki/ADR%E2%80%90006:-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EB%AA%A9%EB%A1%9D-API-%ED%8E%98%EC%9D%B4%EC%A7%80%EB%84%A4%EC%9D%B4%EC%85%98-%EB%B0%A9%EC%8B%9D-%EA%B2%B0%EC%A0%95)
 - [ADR-007: FE 디자인 패턴 구성(FSD)](https://github.com/boostcampwm2025/web01-BoostUs/wiki/ADR%E2%80%90007-FE-%EB%94%94%EC%9E%90%EC%9D%B8-%ED%8C%A8%ED%84%B4-%EA%B5%AC%EC%84%B1(FSD))
 - [ADR-008: 렌더링 전략 최적화 (ISR & On-demand ISR + Hydration)](https://github.com/boostcampwm2025/web01-BoostUs/wiki/ADR-008:-%EB%A0%8C%EB%8D%94%EB%A7%81-%EC%A0%84%EB%9E%B5-%EC%B5%9C%EC%A0%81%ED%99%94-(ISR-&-On%E2%80%90demand-ISR---Hydration))
+- [ADR-009: 서버 상태 관리 라이브러리 도입 (TanStack Query)](https://github.com/boostcampwm2025/web01-BoostUs/wiki/ADR-009:-%EC%84%9C%EB%B2%84-%EC%83%81%ED%83%9C-%EA%B4%80%EB%A6%AC-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC-%EB%8F%84%EC%9E%85-(TanStack-Query))
 
 </details>
 
