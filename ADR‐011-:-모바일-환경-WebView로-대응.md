@@ -37,7 +37,7 @@ OAuth는 스킴 기반 경로를 구현했지만, 로컬/시뮬레이터 안정�
 
 #### OAuth 플로우 운영 기준
 | 구분 | 로그인 시작 | 콜백 처리 | 기본 여부 | 비고 |
-| -- | -- | -- | -- | -- |
+| -- | -- | -- | --- | -- |
 | Web OAuth (현재) | `/api/auth/login?redirect=...` | `http://localhost:3000/api/auth/github/callback` → FE 리다이렉트 | **기본** | 시뮬레이터/로컬에서 가장 안정적 |
 | Scheme OAuth (구현됨) | `/api/auth/login?mobile=1&redirect=...` | `com.boostus.app://auth/callback?...` + `appUrlOpen` | 선택 | 중간 리다이렉트 정지 이슈로 기본 비활성 |
 
